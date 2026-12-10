@@ -1,0 +1,2 @@
+# CodigoOtimizadorMaralacIntegradoaoRUFAS
+Projeto final para Pesquisa Operacional
